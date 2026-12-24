@@ -1,4 +1,4 @@
-# This file contains AI-generated lines (marked [AI]); the rest is written by Nygmat Galymzhan.
+# This file contains AI-generated lines (marked [AI]); the rest is written by Farabi Abay
 import unittest  # [AI]
 
 from myhash.sha256 import sha256, bit_difference
