@@ -2,7 +2,7 @@
 
 ## Contribution statement
 
-Author: Nygmat Galymzhan, Astana IT University
+Author: Farabi Abay, Astana IT University
 
 I wrote Task 1 (SHA-256) and Task 2 (Merkle tree: `merkle_root`, `merkle_proof` and the tests) myself; in these tasks Claude wrote only the lines marked `[AI]` in `tests/test_sha256.py` and the function `verify_proof_synthetic` marked `synthetic`. The code for Tasks 3–6 (`blockchain/block.py`, `blockchain/chain.py`, `main.py`, `tests/test_chain.py`) was written by Claude; I studied it, understood it and committed it. I wrote the explanations in this report myself; for Task 1 I used Claude's earlier explanation as a base and shortened it. All requests to Claude are listed in `PROMPTS.md`.
 
