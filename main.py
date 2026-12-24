@@ -1,7 +1,7 @@
 from blockchain.chain import add_record, get_pending, get_blocks, mine, verify, CHAIN_FILE
 from blockchain.merkle import merkle_proof, verify_proof_synthetic
 
-AUTHOR = "Galymzhan"
+AUTHOR = "Farabi"
 
 
 def print_menu(miner):
