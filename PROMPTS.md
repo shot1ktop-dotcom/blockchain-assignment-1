@@ -1,5 +1,3 @@
-Prompts
-
 Tool: Claude (chat on claude.ai), 18–19 December 2026. Below are my requests, in short form, and what I received.
 
 Start
