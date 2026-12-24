@@ -1,4 +1,4 @@
-# This file contains machine-generated lines (marked synthetic); the rest is written by Nygmat Galymzhan.
+# This file contains machine-generated lines (marked synthetic); the rest is written by Farabi Abay
 from myhash.sha256 import sha256
 
 
