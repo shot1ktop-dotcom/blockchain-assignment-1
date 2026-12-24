@@ -2,7 +2,7 @@ Blockchain Technologies 1 — Assignment 1
 
 Bitcoin-style blockchain: a hand-written SHA-256, a Merkle tree, blocks in a shared file, simple Proof of Work mining and verification. Console program in Python.
 
-Author: Nygmat Galymzhan, Astana IT University Branch: assignment-1
+Author: Farabi Abay, Astana IT University Branch: assignment-1
 
 Warning: learning project only. This code is simplified and has not been audited. Never use it for real data or real money.
 
